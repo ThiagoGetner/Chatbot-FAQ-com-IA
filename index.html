@@ -9,9 +9,28 @@
 <body>
   <div class="chat-container">
     <h2>🤖 Chatbot FAQ</h2>
+    <p id="status">Modo: FAQ local (sem LLM)</p>
     <div id="chat-box"></div>
     <input type="text" id="user-input" placeholder="Digite sua pergunta...">
     <button onclick="sendMessage()">Enviar</button>
+    <details>
+      <summary>Configuração da IA (opcional)</summary>
+      <p>
+        Com o servidor rodando (<code>uvicorn server:app --reload</code>),
+        a chave fica no <code>.env</code> e você não precisa preencher
+        nada aqui. Sem servidor, cole a chave abaixo para chamar a API
+        direto do navegador — ela fica só nesta página, não é salva em
+        arquivo.
+      </p>
+      <label>
+        Chave da API
+        <input type="password" id="api-key" placeholder="sk-..." autocomplete="off">
+      </label>
+      <label>
+        Modelo
+        <input type="text" id="model" value="gpt-4o-mini">
+      </label>
+    </details>
   </div>
   <script src="script.js"></script>
 </body>

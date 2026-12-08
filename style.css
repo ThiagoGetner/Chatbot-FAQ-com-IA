@@ -26,3 +26,28 @@ body {
 
 .user { color: blue; margin: 5px 0; }
 .bot { color: green; margin: 5px 0; }
+
+/* Adicionado na versão com LLM via API */
+#status {
+  font-size: 13px;
+  color: #555;
+  margin: 0 0 10px;
+}
+
+.chat-container details {
+  font-size: 13px;
+  color: #444;
+  margin-top: 12px;
+}
+
+.chat-container details label {
+  display: block;
+  margin-top: 8px;
+}
+
+.chat-container details input {
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 4px;
+  padding: 6px;
+}
